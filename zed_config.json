@@ -1,0 +1,63 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "git": {
+    "inline_blame": {
+      "location": "inline"
+    }
+  },
+  "proxy": "",
+  "agent": {
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "which_key": {
+    "enabled": false
+  },
+  "markdown_preview": {
+    "font_size": 13.0,
+    "font_family": "JetBrains Mono"
+  },
+  "ui_font_family": "JetBrains Mono",
+  "terminal": {
+    "font_size": 13.0,
+    "font_family": "JetBrainsMono Nerd Font"
+  },
+  "project_panel": {
+    "hide_root": false,
+    "git_status_indicator": true,
+    "scrollbar": {
+      "horizontal_scroll": true
+    },
+    "folder_indicator": "both",
+    "entry_spacing": "standard",
+    "dock": "left",
+    "auto_fold_dirs": true
+  },
+  "minimap": {
+    "show": "always"
+  },
+  "buffer_font_family": "JetBrains Mono",
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  "ui_font_size": 16.0,
+  "buffer_font_size": 13.0,
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Light",
+    "dark": "Gruvbox Dark",
+  },
+}
